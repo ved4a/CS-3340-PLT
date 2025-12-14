@@ -1,0 +1,39 @@
+--------------------
+ST:global, Parent:null
+--------------------
+result, int, global, null
+add, func, global, add
+multi, func, global, multi
+--------------------
+
+--------------------
+ST:add, Parent:global
+--------------------
+retVal, int, local, null
+x, int, local, null
+y, int, local, null
+--------------------
+
+--------------------
+ST:multi, Parent:global
+--------------------
+retVal, int, local, null
+a, int, local, null
+b, int, local, null
+c, int, local, null
+temp, int, local, null
+--------------------
+
+0:	t0 = x + y
+1:	retVal = t0
+2:	return retVal
+3:	t1 = a * b
+4:	temp = t1
+5:	t2 = temp * c
+6:	retVal = t2
+7:	return retVal
+8:	param 3
+9:	param 5
+10:	t3 = call add
+11:	result = t3
+12:	stop

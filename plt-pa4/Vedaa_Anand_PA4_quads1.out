@@ -1,0 +1,46 @@
+--------------------
+ST:global, Parent:null
+--------------------
+a, int, global, null
+b, int, global, null
+c, int, global, null
+result, string, global, null
+max, func, global, max
+--------------------
+
+--------------------
+ST:max, Parent:global
+--------------------
+retVal, int, local, null
+x, int, local, null
+y, int, local, null
+--------------------
+
+0:	if x > y goto 2
+1:	goto 4
+2:	retVal = x
+3:	goto 0
+4:	retVal = y
+5:	return retVal
+6:	a = 10
+7:	b = 20
+8:	c = 0
+9:	if c < 5 goto 11
+10:	goto 26
+11:	t0 = c + 1
+12:	c = t0
+13:	param b
+14:	param a
+15:	t1 = call max
+16:	a = t1
+17:	if a >= b goto 19
+18:	goto 23
+19:	result = 'a is max'
+20:	t2 = b + c
+21:	b = t2
+22:	goto 9
+23:	t3 = a * 2
+24:	a = t3
+25:	goto 9
+26:	result = 'Done'
+27:	stop

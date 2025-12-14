@@ -1,0 +1,16 @@
+--------------------
+ST:global, Parent:null
+--------------------
+result, int, global, null
+--------------------
+
+0:	t0 = 3 * 4
+1:	t1 = 2 + t0
+2:	t2 = 10 / 2
+3:	t3 = t1 - t2
+4:	result = t3
+5:	t4 = 2 + 3
+6:	t5 = 4 - 1
+7:	t6 = t4 * t5
+8:	result = t6
+9:	stop

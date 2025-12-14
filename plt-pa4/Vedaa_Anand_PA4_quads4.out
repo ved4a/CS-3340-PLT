@@ -1,0 +1,26 @@
+--------------------
+ST:global, Parent:null
+--------------------
+a, int, global, null
+b, int, global, null
+--------------------
+
+0:	if a < b goto 2
+1:	goto 3
+2:	a = 1
+3:	if a > b goto 5
+4:	goto 6
+5:	a = 2
+6:	if a <= b goto 8
+7:	goto 9
+8:	a = 3
+9:	if a >= b goto 11
+10:	goto 12
+11:	a = 4
+12:	if a = b goto 14
+13:	goto 15
+14:	a = 5
+15:	if a <> b goto 17
+16:	goto 0
+17:	a = 6
+18:	stop
