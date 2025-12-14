@@ -1,0 +1,53 @@
+PROGRAM fulltest;
+VAR x, y, z: INTEGER;
+VAR abc, xyz: STRING;
+
+FUNCTION multi(a, b: INTEGER; c: STRING): INTEGER;
+VAR result: INTEGER;
+BEGIN
+    result := (a + b) * (a - b);
+    IF result <> 0 THEN
+        multi := result / 2
+    ELSE
+        multi := 0
+END;
+
+FUNCTION simple(n: INTEGER): INTEGER;
+BEGIN
+    simple := n
+END;
+
+BEGIN
+    x := 0;
+    y := +10;
+    z := -5;
+    abc := 'Hello World';
+    xyz := '';
+    
+    IF x = 0 THEN
+        x := 1
+    ELSE
+        x := 2;
+    
+    IF y > z THEN
+    BEGIN
+        y := y / 2;
+        z := (y + z) * (x - 1)
+    END
+    ELSE
+        z := 0;
+    
+    WHILE x < 5 DO
+        x := x + 1;
+    
+    y := multi(x, y, abc);
+    z := simple((x + y) / 2);
+    
+    IF x <= y THEN
+    BEGIN
+        IF y >= z THEN
+        BEGIN
+            x := x * 2
+        END
+    END
+END.
