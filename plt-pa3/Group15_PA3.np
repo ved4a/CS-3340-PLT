@@ -1,0 +1,53 @@
+PROGRAM testprog;
+VAR x, y, z: INTEGER;
+VAR msg: STRING;
+
+FUNCTION max(a, b: INTEGER): INTEGER;
+VAR result: INTEGER;
+BEGIN
+    IF a > b THEN
+        max := a
+    ELSE
+        max := b
+END;
+
+FUNCTION factorial(n: INTEGER): INTEGER;
+VAR i, result: INTEGER;
+BEGIN
+    result := 1;
+    i := 1;
+    WHILE i <= n DO
+    BEGIN
+        result := result * i;
+        i := i + 1
+    END;
+    factorial := result
+END;
+
+BEGIN
+    x := 10;
+    y := 5;
+    z := 0;
+    msg := 'Hello';
+    
+    IF x > y THEN
+        z := x - y
+    ELSE
+        z := y - x;
+    
+    z := max(x, y);
+    
+    WHILE z > 0 DO
+    BEGIN
+        x := x + 1;
+        z := z - 1
+    END;
+    
+    y := factorial(5);
+    
+    IF x <= y THEN
+    BEGIN
+        IF y >= z THEN
+            x := (x + y) * 2
+    END
+END.

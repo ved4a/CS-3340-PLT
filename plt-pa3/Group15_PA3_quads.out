@@ -1,0 +1,106 @@
+--------------------
+ST:global, Parent:null
+--------------------
+x, int, global, null
+y, int, global, null
+z, int, global, null
+msg, string, global, null
+max, int x int -> int, func, ST:max
+factorial, int -> int, func, ST:factorial
+--------------------
+ST:max, Parent:global
+--------------------
+a, int, param, null
+b, int, param, null
+max, int, local, null
+result, int, local, null
+--------------------
+ST:factorial, Parent:global
+--------------------
+n, int, param, null
+factorial, int, local, null
+i, int, local, null
+result, int, local, null
+
+0:	func begin max
+1:	if a > b goto 4
+2:	t0 = 0
+3:	goto 5
+4:	t0 = 1
+5:	ifFalse t0 goto 8
+6:	max = a
+7:	goto 9
+8:	max = b
+9:	func end max
+10:	func begin factorial
+11:	t1 = 1
+12:	result = t1
+13:	t2 = 1
+14:	i = t2
+15:	if i <= n goto 18
+16:	t3 = 0
+17:	goto 19
+18:	t3 = 1
+19:	ifFalse t3 goto 26
+20:	t4 = result * i
+21:	result = t4
+22:	t5 = 1
+23:	t6 = i + t5
+24:	i = t6
+25:	goto 15
+26:	factorial = result
+27:	func end factorial
+28:	t7 = 10
+29:	x = t7
+30:	t8 = 5
+31:	y = t8
+32:	t9 = 0
+33:	z = t9
+34:	t10 = 'Hello'
+35:	msg = t10
+36:	if x > y goto 39
+37:	t11 = 0
+38:	goto 40
+39:	t11 = 1
+40:	ifFalse t11 goto 44
+41:	t12 = x - y
+42:	z = t12
+43:	goto 46
+44:	t13 = y - x
+45:	z = t13
+46:	param x
+47:	param y
+48:	t14 = call max, 2
+49:	z = t14
+50:	t15 = 0
+51:	if z > t15 goto 54
+52:	t16 = 0
+53:	goto 55
+54:	t16 = 1
+55:	ifFalse t16 goto 63
+56:	t17 = 1
+57:	t18 = x + t17
+58:	x = t18
+59:	t19 = 1
+60:	t20 = z - t19
+61:	z = t20
+62:	goto 50
+63:	t21 = 5
+64:	param t21
+65:	t22 = call factorial, 1
+66:	y = t22
+67:	if x <= y goto 70
+68:	t23 = 0
+69:	goto 71
+70:	t23 = 1
+71:	ifFalse t23 goto 81
+72:	if y >= z goto 75
+73:	t24 = 0
+74:	goto 76
+75:	t24 = 1
+76:	ifFalse t24 goto 81
+77:	t25 = x + y
+78:	t26 = 2
+79:	t27 = t25 * t26
+80:	x = t27
+81:	stop
