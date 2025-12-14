@@ -1,0 +1,14 @@
+{ hello world! }
+PROGRAM add;
+
+VAR x, y: INTEGER;
+VAR z: INTEGER;
+
+BEGIN
+    x := 14;
+    y := -9;
+    z := x + y * ( 10 / 2 );
+    write(x, '+', y, '=', z);
+    writeln('Done');
+    writeln($)
+END.
